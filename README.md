@@ -1,52 +1,54 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=220&section=header&text=Hi%20There%20I'm%20Mohamed%20Amine&fontSize=32&fontColor=ffffff&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,100:0072ff&height=200&section=header&text=Hi%20There,%20I'm%20Mohamed%20Amine&fontSize=34&fontColor=ffffff&animation=twinkling" />
 </p>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Web+%26+App+Developer+in+Training;Learning+C%2B%2B%2C+HTML%2C+CSS%2C+JavaScript;Exploring+Modern+Tech+and+Open+Source)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=700&lines=Aspiring+Full-Stack+Developer;Mastering+CS+Fundamentals+%26+C%2B%2B+Algorithms;Exploring+Modern+Web+Tech+%26+Open+Source" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  <a href="mailto:AmineMU19@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohamed-amine-lariba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>&nbsp;&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=AmineMU&style=for-the-badge&color=0072ff&label=Profile+Views" alt="Profile Views" />
+</p>
 
 ---
 
 ### 👨‍💻 About Me
-- 🌱 Aspiring full-stack web and app developer in training  
-- 🔭 Currently learning programming fundamentals with C++  
-- 🎯 Interested in building websites and applications  
-- 📚 Exploring GitHub, open-source, and project collaboration  
-- 💡 Building small projects to practice and improve skills  
+- 🌱 **Aspiring Full-Stack Developer** building a solid foundation in computer science.
+- 🔭 **Currently focusing on** C++ programming, algorithms, and problem-solving.
+- 🎯 **Goal:** Building practical web and desktop applications step by step.
+- 📚 **Exploring** Git, GitHub workflows, and clean code practices.
+
+---
+
+### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <a href="mailto:AmineMU19@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mohamed-amine-lariba/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <br/>
+  <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" alt="Visual Studio" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
 </p>
 
 ---
 
-<details>
-  <summary><b>🛠️ Tech I'm Learning</b></summary>
-  <br/>
+### 📊 GitHub Stats
 
-![C++](https://img.shields.io/badge/C++-00599C.svg?&style=flat&logo=c%2B%2B&logoColor=white)&nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-E34F26.svg?&style=flat&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?&style=flat&logo=css3&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-323330.svg?&style=flat&logo=javascript&logoColor=%23F7DF1E)&nbsp;
-![Git](https://img.shields.io/badge/GIT-%23F05033.svg?&style=flat&logo=git&logoColor=white)&nbsp;
-![GitHub](https://img.shields.io/badge/GITHUB-%23121011.svg?&style=flat&logo=github&logoColor=white)&nbsp;
+<p align="center">
+  <img height="150px" src="https://github-readme-stats.vercel.app/api?username=AmineMU&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmineMU&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" alt="Top Languages" />
+</p>
 
-</details>
-
-<details>
-  <summary><b>📊 GitHub Stats</b></summary>
-  <br/>
-    <p align="center">
-        <img height="137px" src="https://github-readme-streak-stats.herokuapp.com/?user=AmineMU&hide_border=true&theme=tokyonight" />
-    </p>
-    <p align="center">
-        <img height="137px" src="https://github-readme-stats.vercel.app/api?username=AmineMU&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&count_private=true&line_height=21&theme=radical" /> 
-        <img height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmineMU&hide=html&hide_title=true&hide_border=true&layout=compact&langs_count=8&theme=gruvbox" />
-    </p>
-</details>
-
----
-
-<p align="right">
-<img src="https://komarev.com/ghpvc/?username=AmineMU&style=plastic&label=Views"><img>
+<p align="center">
+  <img height="150px" src="https://github-readme-streak-stats.herokuapp.com/?user=AmineMU&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
 </p>
